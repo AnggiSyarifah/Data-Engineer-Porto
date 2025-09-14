@@ -1,0 +1,6 @@
+pyspark
+psycopg2-binary
+pandas
+sqlalchemy
+kafka-python
+jupyter
